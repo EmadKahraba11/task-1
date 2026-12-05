@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #E4DFF5 0%, #F7D6E6 35%, #FFE3C8 65%, #CFE8FF 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.analyzer-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+input,
+button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #1f4e9c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.report {
+    margin-top: 15px;
+    padding: 15px;
+    background: #eef2f9;
+    border-radius: 5px;
+    display: none;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
